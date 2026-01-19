@@ -44,7 +44,7 @@ O site foi desenvolvido com foco em **design limpo, responsividade e clareza**, 
 
 * 💼 LinkedIn: [Wanderson Queiroz](https://www.linkedin.com/in/wanderson-queiroz-099b87232/)
 * 📧 E-mail: [wqueiroz708@gmail.com](mailto:wqueiroz708@email.com)
-* 🌐 Portfólio Online: [Wanderson Queiroz](https://wqueiroz-dev.github.io/meu-portfolio/)
+* 🌐 Portfólio Online: [Wanderson Queiroz](https://wqueiroz-dev.github.io/Portf-lio/)
 
 ---
 
